@@ -119,3 +119,45 @@ _16-09-2026 (G.2.10)_
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/7d50c2f)
 
 ---
+
+# Lesson 04 - Introduction to the React library
+
+_18-09-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Reviewed HTTP servers built in previous lessons (Serv and Vite) and their differences
+- Introduced Single-Page Application (SPA) architecture and motivation
+- Introduced React and ReactDOM as the client-side framework for the course
+- Demonstrated project setup: installing React, ReactDOM, and TypeScript type definitions
+- Explained the role of `createRoot` and `render` in connecting React to the DOM
+- Demonstrated `React.createElement` for building a React element tree
+- Introduced JSX/TSX as a syntactic extension to TypeScript that compiles to `createElement` calls
+- Explained the Virtual DOM concept and why React only updates changed nodes
+- Discussed JSX transform modes: classic vs. automatic
+- Assigned hands-on exercise: replicate the demonstrated setup and explore the Virtual DOM
+
+**Topics Covered**
+
+- Recap: Serv vs. Vite as HTTP servers
+- SPA architecture: motivation, structure, client/server separation
+- React ecosystem: React core, ReactDOM, and why they are separate packages
+- Project setup with `pnpm`: `dependencies` vs. `devDependencies`
+- TypeScript type packages (`@types/react`, `@types/react-dom`)
+- `tsconfig.json` configuration for JSX support
+- `createRoot` and `render` API (ReactDOM Client)
+- `React.createElement`: element type, props, children
+- JSX/TSX syntax and compilation by Vite + TypeScript compiler
+- Virtual DOM: concept, motivation, and performance implications
+- Classic vs. automatic JSX transform (import requirement difference)
+- Expressions in JavaScript/TypeScript: definition and relevance to JSX
+- SPA performance benefits: reduced server load, improved UX
+- Conventions: `src/` directory, `.tsx` file extension
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20260918_082501UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/47bae49)
+
+---
