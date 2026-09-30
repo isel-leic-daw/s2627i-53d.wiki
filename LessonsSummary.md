@@ -72,32 +72,44 @@ _11-09-2026 (F.-1.11 LH3)_
 
 ---
 
-# Lesson 03 (_16-09-2026_) - The TypeScript type system
+# Lesson 03 - The TypeScript type system
+
+_16-09-2026 (G.2.10)_
 
 **Summary**
 
-* Why types exist at all: a type **restricts** the values an identifier may hold and the operations allowed on it. Restrictions matter only because programmers make mistakes.
-* JavaScript's weak typing means those mistakes surface **only at runtime**; a compiler turns them into errors before execution.
-* **TypeScript = JavaScript + types**. Every valid JavaScript program is a valid TypeScript program, and the two can be mixed in the same file.
-* There is no TypeScript runtime: the code is **transpiled** to JavaScript (`tsc`) and all type information is erased. What survives is the guarantee that the compiler checked it.
-  * *Transpiler* rather than *compiler* because source and target languages sit at a similar level of abstraction.
-* Demonstration of JavaScript's **implicit conversions** as the motivation: `+` on mixed operands, `true + true`, `[] + []`, `{} + {}` producing `[object Object]`, and `undefined` arithmetic producing `NaN`.
-* Primitive types: `string`, `number`, `boolean`. Composite types: typed arrays (`string[]`, `string[][]`).
-* **Tuples** - fixed-length arrays with a declared type per position.
-* Functions: types on parameters and on the return value. A declared return type must be satisfied on **every** path through the function.
-  * Arrow functions keep the JavaScript syntax; no new notation.
-* **Union types** (`number | MyError`) - a value may be of one of several types.
-  * Main use case: **reporting errors without exceptions**, returning either the result or an error object. Achieving the same in a nominally typed language such as Kotlin would require an artificial inheritance hierarchy.
-* Declaring new types with `type <name> = ...`, including anonymous object types.
-* **Structural typing** (*duck typing*): compatibility is decided by **shape**, not by name. A value is assignable if it has all the required properties with compatible types; extra properties are allowed in the source but not missing ones.
-  * Applies to assignment and to parameter passing alike.
-  * Contrast with Kotlin's **nominal** compatibility, where inheritance is the only way to relate types.
-* **Type narrowing** and smart casts: after a `typeof` test the compiler knows the concrete type inside each branch.
-* **Generics** - a parameterized type that is only complete once concrete types are supplied, e.g. `type Predicate<T> = (input: T) => boolean` used as `Predicate<string>`.
-* **Literal types** - a type whose values are a fixed set of literals (`type PrimaryColor = "red" | "green" | "blue"`), a lightweight replacement for enumerations.
-* **Discriminated union types** - a common property identifies which variant an object is, letting the compiler narrow the rest. Natural fit for modelling the outcome of a `fetch` (success vs each error condition) instead of throwing exceptions.
-* Intersection types left for self-study.
-* `any` as the escape hatch back to untyped JavaScript: use it only where the flexibility is actually wanted.
+- Introduction to TypeScript as a typed superset of JavaScript
+- Why type systems exist: restricting values, operations, and catching programmer errors at compile time
+- TypeScript compilation/transpilation: TypeScript to JavaScript, with type information erased after verification
+- Primitive types, array types, tuple types, function types in TypeScript
+- Union types and their practical use for error reporting without exceptions
+- Structural typing (duck typing) in TypeScript vs. nominal typing in Kotlin
+- Type aliases, object types, and inline type definitions
+- Generics in TypeScript
+- Type narrowing and smart casts
+- Literal types as a substitute for enumerations
+- Discriminated union types for modelling HTTP responses and error handling
+- Brief mention of intersection types (left for self-study)
+- Practical demo: using `tsc` and VS Code with TypeScript files
+- Next lecture: introduction to React
+
+**Topics Covered**
+
+- Why JavaScript lacks a type system and the problems this causes
+- TypeScript as a typed superset of JavaScript
+- Transpilation vs. compilation
+- Primitive types: `string`, `number`, `boolean`
+- Array types and tuple types
+- Function types with typed parameters and return types
+- Union types (`number | string`, `number | MyError`)
+- Type aliases with the `type` keyword
+- Structural typing / duck typing
+- Generics (`Predicate<T>`)
+- Type narrowing with `typeof` and smart casts
+- Literal types and `PrimaryColor` example
+- Discriminated union types (`FetchResult` example)
+- Tooling: `tsc`, `npm install tsc`, VS Code TypeScript integration
+- Exercises assigned for self-study; next lecture covers React
 
 ---
 **Resources**
@@ -105,6 +117,5 @@ _11-09-2026 (F.-1.11 LH3)_
 - [Recording (part 1)](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20260916_103150UTC-Meeting%20Recording.mp4)
 - [Recording (part 2)](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20260916_104510UTC-Meeting%20Recording.mp4)
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/7d50c2f)
-- [Wiki](https://github.com/isel-leic-daw/s2627i-53d/wiki)
 
 ---
