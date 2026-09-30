@@ -1,4 +1,14 @@
 
+# Lessons Summary <!-- omit in toc -->
+
+## Table of Contents <!-- omit in toc -->
+
+- [Lesson 01 - DAW intro and distinguish from IPW and LS](#lesson-01---daw-intro-and-distinguish-from-ipw-and-ls)
+- [Lesson 02 - Browser as JS host; Vite; TypeScript](#lesson-02---browser-as-js-host-vite-typescript)
+- [Lesson 03 - The TypeScript type system](#lesson-03---the-typescript-type-system)
+- [Lesson 04 - Introduction to the React library](#lesson-04---introduction-to-the-react-library)
+- [Lesson 05 - React components, props and state](#lesson-05---react-components-props-and-state)
+
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
 _09-09-2026 (G.2.10)_
