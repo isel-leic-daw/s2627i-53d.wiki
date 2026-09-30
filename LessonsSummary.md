@@ -161,3 +161,46 @@ _18-09-2026 (F.-1.11 LH3)_
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/47bae49)
 
 ---
+
+# Lesson 05 - React components, props and state
+
+_23-09-2026 (G.2.10)_
+
+**Summary**
+
+- Reviewed the distinction between the real DOM and React’s Virtual DOM
+- Demonstrated why direct DOM manipulation must be avoided when using React
+- Explained the role of `createRoot` as the bridge between the DOM and React
+- Showed how React reconciles the Virtual DOM with the real DOM (only updating what changed)
+- Used `MutationObserver` to observe and prove React’s minimal DOM update behavior
+- Introduced JSX-based component functions and the naming convention (capitalized functions)
+- Explained how component attributes map to function parameters (props), including destructuring
+- Introduced the problem of component state management
+- Demonstrated why naive approaches to state (local variables, module-level variables) fail in React
+- Introduced `useState` as the correct mechanism for maintaining component state
+- Showed a `Counter` component example with two independent instances
+
+**Topics Covered**
+
+- Virtual DOM vs. real DOM
+- `createRoot`: the React/DOM boundary
+- React reconciliation: minimal DOM updates
+- `MutationObserver` API (DOM specification, not React)
+- JSX syntax and component functions
+- Component naming rules (must start with uppercase)
+- Props: attribute-to-parameter mapping and destructuring
+- The `key` attribute: purpose, uniqueness requirement, and consequences of misuse
+- Component composition and file structure conventions
+- State management problem: why local and module-level variables fail
+- `useState` hook: syntax, tuple return, initial value, setter function
+- `setInterval` and the model/view update loop
+- `App` component as application root
+- React documentation resources ([react.dev](https://react.dev))
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20260923_101755UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/bf1d2f1)
+
+---
