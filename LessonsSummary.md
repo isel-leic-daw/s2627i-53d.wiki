@@ -10,6 +10,7 @@
 - [Lesson 05 - React components, props and state](#lesson-05---react-components-props-and-state)
 - [Lesson 06 - Practical class: React effects](#lesson-06---practical-class-react-effects)
 - [Lesson 07 - React effects, refs and context](#lesson-07---react-effects-refs-and-context)
+- [Lesson 08 - React context](#lesson-08---react-context)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -268,5 +269,38 @@ _30-09-2026 (G.2.10)_
 
 - [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20260930_101050UTC-Meeting%20Recording.mp4)
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/4804ae1)
+
+---
+
+# Lesson 08 - React context
+
+_02-10-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Demonstrated the use of `createContext` and `useContext` in React with TypeScript
+- Showed how to type a context using a union type (e.g., `"light" | "dark"`)
+- Explained how child components inherit context values via `useContext`
+- Demonstrated combining `useContext` with `useState` to allow individual components to override the inherited theme
+- Debugged a live issue where buttons were unexpectedly changing theme, traced to an unintended nested `ThemeContext.Provider` being created inside the `Panel` component
+
+**Topics Covered**
+
+- `createContext` and its generic type parameter
+- `useContext` hook usage in child components
+- Typing a React context with a TypeScript union type
+- `ThemeContext.Provider` and the `value` prop
+- Passing `value` to a context provider (light vs dark)
+- TypeScript enforcement of valid context values (e.g., `"gray"` rejected as not assignable)
+- Combining `useContext` with `useState` to initialize local state from inherited context
+- How `useState` only uses its initial value on the first render
+- Live debugging: unintended nested provider causing unexpected re-rendering behavior
+- CSS theming classes: `panel-light`, `panel-dark`, `button-light`, `button-dark`
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261002_094112UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/5632a24)
 
 ---
