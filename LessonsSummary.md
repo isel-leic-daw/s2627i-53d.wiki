@@ -8,6 +8,7 @@
 - [Lesson 03 - The TypeScript type system](#lesson-03---the-typescript-type-system)
 - [Lesson 04 - Introduction to the React library](#lesson-04---introduction-to-the-react-library)
 - [Lesson 05 - React components, props and state](#lesson-05---react-components-props-and-state)
+- [Lesson 06 - Practical class: React effects](#lesson-06---practical-class-react-effects)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -212,5 +213,29 @@ _23-09-2026 (G.2.10)_
 
 - [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20260923_101755UTC-Meeting%20Recording.mp4)
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/bf1d2f1)
+
+---
+
+# Lesson 06 - Practical class: React effects
+
+_25-09-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Practical class, with no lecture: students worked autonomously on the lecture notes [Introduction to React Effects](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/notes-06-react-effects.md), with support from the lecturer.
+
+**Topics Covered**
+
+- The `Timer` component: why `setInterval` cannot be called during the render
+- The `useEffect` hook: _effect function_, dependency array and _cleanup function_
+- Enabling and disabling a component: _mounting_ and _unmounting_
+- Making the period configurable: dependency array and _stale observations_
+- State setter with an _update function_ (`setCount(currState => currState + 1)`)
+- Additional exercise: pause/resume button for the `Timer` component
+
+---
+**Resources**
+
+- [Lecture notes: Introduction to React Effects](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/notes-06-react-effects.md)
 
 ---
