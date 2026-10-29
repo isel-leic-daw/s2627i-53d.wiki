@@ -13,6 +13,7 @@
 - [Lesson 08 - React context](#lesson-08---react-context)
 - [Lesson 09 - Discussions of the first exercise set](#lesson-09---discussions-of-the-first-exercise-set)
 - [Lesson 10 - No class](#lesson-10---no-class)
+- [Lesson 11 - Discussions of the first exercise set](#lesson-11---discussions-of-the-first-exercise-set)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -324,5 +325,15 @@ _09-10-2026 (F.-1.11 LH3)_
 **Summary**
 
 - No class: cancelled due to lack of water supply at ISEL.
+
+---
+
+# Lesson 11 - Discussions of the first exercise set
+
+_14-10-2026 (G.2.10)_
+
+**Summary**
+
+- Discussions of the first exercise set.
 
 ---
