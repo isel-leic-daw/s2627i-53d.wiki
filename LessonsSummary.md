@@ -16,6 +16,7 @@
 - [Lesson 11 - Discussions of the first exercise set](#lesson-11---discussions-of-the-first-exercise-set)
 - [Lesson 12 - Discussions of the first exercise set](#lesson-12---discussions-of-the-first-exercise-set)
 - [Lesson 13 - Discussions of the first exercise set](#lesson-13---discussions-of-the-first-exercise-set)
+- [Lesson 14 - Gradle, Spring Boot and Servlets](#lesson-14---gradle-spring-boot-and-servlets)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -357,5 +358,44 @@ _21-10-2026 (G.2.10)_
 **Summary**
 
 - Discussions of the first exercise set.
+
+---
+
+# Lesson 14 - Gradle, Spring Boot and Servlets
+
+_23-10-2026 (F.-1.11 LH3)_
+
+> **Note:** the code for this lesson is in the [`lesson14`](https://github.com/isel-leic-daw/s2627i-53d/tree/main/lesson14) folder. In the recording it is referred to as `lesson12`: the folder was later renamed so that its number matches the lesson number.
+
+**Summary**
+
+- Reviewed the purpose and role of Gradle as a build automation and dependency management tool
+- Compared Gradle to equivalent tools in other ecosystems (npm, Maven, NuGet)
+- Demonstrated the Gradle Wrapper mechanism and its rationale
+- Walked through a Spring Boot project structure created via Spring Initializr
+- Demonstrated building and running a Spring Boot application as an uber JAR
+- Introduced HTTP Content Negotiation via the `Accept` header
+- Briefly introduced Java Servlets (via Tomcat) as the low-level foundation underlying Spring
+
+**Topics Covered**
+
+- Gradle: purpose, concepts (tasks, plugins, dependency management)
+- Dependency management: repositories, versioning challenges, Maven Central
+- Gradle vs. Maven vs. npm vs. NuGet: cross-ecosystem comparison
+- Gradle Wrapper: rationale, structure, version pinning
+- Spring Boot project structure (from Spring Initializr)
+- Build output: the uber JAR and its contents
+- Running a Spring Boot application via `java -jar`
+- HTTP Content Negotiation: the `Accept` header
+- Java Servlets: `HttpServlet`, `doGet`, `doPost`, request/response objects
+- Horizontal vs. vertical scalability
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261023_092443UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/b12ca80)
+- [Lecture notes: Build Automation and Continuous Integration](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/notes-10-build-and-ci.md)
+- [Lecture notes: Spring Boot introductory exercises](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/notes-11-spring-boot-intro.md)
 
 ---
