@@ -15,6 +15,7 @@
 - [Lesson 10 - No class](#lesson-10---no-class)
 - [Lesson 11 - Discussions of the first exercise set](#lesson-11---discussions-of-the-first-exercise-set)
 - [Lesson 12 - Discussions of the first exercise set](#lesson-12---discussions-of-the-first-exercise-set)
+- [Lesson 13 - Discussions of the first exercise set](#lesson-13---discussions-of-the-first-exercise-set)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -342,6 +343,16 @@ _14-10-2026 (G.2.10)_
 # Lesson 12 - Discussions of the first exercise set
 
 _16-10-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Discussions of the first exercise set.
+
+---
+
+# Lesson 13 - Discussions of the first exercise set
+
+_21-10-2026 (G.2.10)_
 
 **Summary**
 
