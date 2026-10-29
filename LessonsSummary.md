@@ -11,6 +11,7 @@
 - [Lesson 06 - Practical class: React effects](#lesson-06---practical-class-react-effects)
 - [Lesson 07 - React effects, refs and context](#lesson-07---react-effects-refs-and-context)
 - [Lesson 08 - React context](#lesson-08---react-context)
+- [Lesson 09 - Discussions of the first exercise set](#lesson-09---discussions-of-the-first-exercise-set)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -302,5 +303,15 @@ _02-10-2026 (F.-1.11 LH3)_
 
 - [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261002_094112UTC-Meeting%20Recording.mp4)
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/5632a24)
+
+---
+
+# Lesson 09 - Discussions of the first exercise set
+
+_07-10-2026 (G.2.10)_
+
+**Summary**
+
+- Discussions of the first exercise set.
 
 ---
