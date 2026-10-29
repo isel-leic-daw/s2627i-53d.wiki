@@ -17,6 +17,7 @@
 - [Lesson 12 - Discussions of the first exercise set](#lesson-12---discussions-of-the-first-exercise-set)
 - [Lesson 13 - Discussions of the first exercise set](#lesson-13---discussions-of-the-first-exercise-set)
 - [Lesson 14 - Gradle, Spring Boot and Servlets](#lesson-14---gradle-spring-boot-and-servlets)
+- [Lesson 15 - Servlets, filters and the Spring MVC pipeline](#lesson-15---servlets-filters-and-the-spring-mvc-pipeline)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -397,5 +398,59 @@ _23-10-2026 (F.-1.11 LH3)_
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/b12ca80)
 - [Lecture notes: Build Automation and Continuous Integration](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/notes-10-build-and-ci.md)
 - [Lecture notes: Spring Boot introductory exercises](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/notes-11-spring-boot-intro.md)
+
+---
+
+# Lesson 15 - Servlets, filters and the Spring MVC pipeline
+
+_28-10-2026 (G.2.10)_
+
+> **Note:** the code for this lesson is in the [`lesson15`](https://github.com/isel-leic-daw/s2627i-53d/tree/main/lesson15) folder. In the recording it is referred to as `lesson13`: the folder was later renamed so that its number matches the lesson number.
+
+**Summary**
+
+- Reviewed the Spring Boot project structure and how to run the application via command line using the Uber JAR
+- Explained the JAR manifest and how the JVM locates the entry point (`Main-Class`)
+- Introduced HTTP server implementations in Java: Jetty and Tomcat, both built on the Servlet API
+- Demonstrated a raw Servlet implementation (`HttpServlet`, `doGet`, `doPost`, etc.)
+- Introduced HTTP filters as a middleware/pipeline mechanism, equivalent to Express middleware (`next`)
+- Explained logging with SLF4J: log levels (debug, info, warning, error, fatal) and why `println` should be avoided in server code
+- Introduced Spring MVC (`spring-boot-starter-web`) and how it abstracts over the Servlet layer
+- Explained Inversion of Control (IoC) and Dependency Injection (DI) via constructor injection
+- Demonstrated the Spring MVC pipeline: `@RestController`, `@GetMapping`, `@PostMapping`, `@PathVariable`, `@RequestParam`, `@RequestBody`
+- Showed how to register a custom `HandlerMethodArgumentResolver` (`ClientIpArgumentResolver`) to inject custom types into controller methods
+- Briefly introduced Jakarta Validation annotations (`@Size`, etc.) for input validation
+- Recommended reviewing the Backend Code Organization guide for structuring Spring projects
+
+**Topics Covered**
+
+- Running a Spring Boot app via Gradle (`build` task) and directly via `java -jar`
+- Uber JAR structure and the `MANIFEST.MF` file (`Main-Class`, `Start-Class`)
+- Kotlin file-level functions and the compiler-generated class name convention
+- Java Servlet API: `HttpServlet`, `doGet`, `doPost`, `doHead`, `doDelete`, etc.
+- HTTP methods: `GET`, `HEAD`, `POST`, `PUT`, `DELETE`, `CONNECT`, `OPTIONS`, `TRACE`, `PATCH`
+- The `HEAD` method: purpose, historical use for cache validation, and the `If-Modified-Since` header
+- HTTP filters: `HttpFilter`, `doFilter`, `FilterChain` / `chain.doFilter()` (equivalent to Express `next`)
+- Jetty and Tomcat as Servlet-compatible HTTP servers
+- Logging with SLF4J: log levels, configuration, and why loggers are essential in server-side code
+- Spring MVC dependency (`spring-boot-starter-web`) and its role
+- Inversion of Control and Dependency Injection via constructor parameters
+- `@Configuration`, `WebMvcConfigurer`, `addArgumentResolvers`, `addInterceptors`
+- `@RestController` and the MVC pattern (Model-View-Controller), where the view is JSON
+- `@GetMapping`, `@PostMapping` with path parameters and `@PathVariable`
+- `@RequestParam` for query string parameters
+- `@RequestBody` and automatic JSON-to-Kotlin object deserialization
+- Custom `HandlerMethodArgumentResolver`: `supportsParameter`, `resolveArgument`
+- `ClientIp` custom argument type resolved from the TCP remote address
+- Jakarta Validation annotations (`@Size`, etc.) for request body validation
+- Backend code organization: controllers, services, data access layers
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261028_112547UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/dde2729)
+- [Lecture notes: Inversion of Control and Dependency Injection](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/a-inversion-of-control-and-dependency-injection.md)
+- [Lecture notes: Backend Code Organization](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/b-backend-code-organization.md)
 
 ---
