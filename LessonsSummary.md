@@ -19,6 +19,7 @@
 - [Lesson 14 - Gradle, Spring Boot and Servlets](#lesson-14---gradle-spring-boot-and-servlets)
 - [Lesson 15 - Servlets, filters and the Spring MVC pipeline](#lesson-15---servlets-filters-and-the-spring-mvc-pipeline)
 - [Lesson 16 - Practical class: Spring MVC request data, validation and JSON](#lesson-16---practical-class-spring-mvc-request-data-validation-and-json)
+- [Lesson 17 - Spring MVC interceptors and argument resolvers](#lesson-17---spring-mvc-interceptors-and-argument-resolvers)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -490,5 +491,36 @@ _30-10-2026 (F.-1.11 LH3)_
 - [Recording (part 1)](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261030_092916UTC-Meeting%20Recording.mp4)
 - [Recording (part 2)](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261030_102545UTC-Meeting%20Recording.mp4)
 - [Tic-Tac-Toe project](https://github.com/isel-leic-daw/s2627i-53d/tree/main/jvm/tic-tac-toe)
+
+---
+
+# Lesson 17 - Spring MVC interceptors and argument resolvers
+
+_04-11-2026 (G.2.10)_
+
+**Summary**
+
+- Reviewed the Spring MVC request pipeline and how HTTP requests reach a controller method
+- Introduced interceptors: purpose, configuration, and lifecycle hooks (`preHandle`, `postHandle`)
+- Reviewed argument resolvers: purpose and how Spring resolves method parameters of custom types
+- Demonstrated the relationship between interceptors and argument resolvers when sharing state per request
+- Introduced the assignment requirement: unique `RequestIdentifier` per request, passed via argument resolver and logged via interceptor
+- Previewed next lecture topic: Server-Sent Events (SSE)
+
+**Topics Covered**
+
+- Spring MVC request pipeline recap
+- `@Configuration` and `WebMvcConfigurer`
+- Interceptors: `preHandle` and `postHandle` hooks
+- Argument resolvers: resolving custom parameter types in controller methods
+- Coordinating interceptors and argument resolvers via request attributes
+- Assignment walkthrough: `RequestIdentifier`, logging, and concurrent request handling
+- Brief mention of Server-Sent Events for the next session
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261104_124352UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/1a79375)
 
 ---
