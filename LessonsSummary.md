@@ -18,6 +18,7 @@
 - [Lesson 13 - Discussions of the first exercise set](#lesson-13---discussions-of-the-first-exercise-set)
 - [Lesson 14 - Gradle, Spring Boot and Servlets](#lesson-14---gradle-spring-boot-and-servlets)
 - [Lesson 15 - Servlets, filters and the Spring MVC pipeline](#lesson-15---servlets-filters-and-the-spring-mvc-pipeline)
+- [Lesson 16 - Practical class: Spring MVC request data, validation and JSON](#lesson-16---practical-class-spring-mvc-request-data-validation-and-json)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -452,5 +453,42 @@ _28-10-2026 (G.2.10)_
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/dde2729)
 - [Lecture notes: Inversion of Control and Dependency Injection](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/a-inversion-of-control-and-dependency-injection.md)
 - [Lecture notes: Backend Code Organization](https://github.com/isel-leic-daw/s2627i-53d/blob/main/00-lecture-notes/b-backend-code-organization.md)
+
+---
+
+# Lesson 16 - Practical class: Spring MVC request data, validation and JSON
+
+_30-10-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Introduced the lab exercises for Lesson 16: a Spring MVC application with random number injection and a Tic-Tac-Toe backend project.
+- Reviewed how HTTP request data is obtained in Spring MVC: query parameters, path variables, and request object data.
+- Explained Jakarta Validation (`@Valid`, `@NotNull`, `@Size`, `@Min`, etc.) and how Spring uses it to validate incoming request bodies.
+- Discussed the Jakarta Beans Validation specification and the concept of Spring-managed beans.
+- Demonstrated `@RestController` and automatic JSON serialization/deserialization via Spring's `MessageConverter` infrastructure.
+- Introduced the concept of separate input/output model classes (DTOs) versus domain objects.
+- Briefly touched on custom `HttpMessageConverter` beans (QR code example).
+
+**Topics Covered**
+
+- Lab exercise 1: Spring MVC endpoint with random number injection per request
+- Lab exercise 2: Tic-Tac-Toe project setup (Docker, Postgres, Spring backend organization)
+- URI structure recap: scheme, path, query, fragment
+- Obtaining request data: path variables vs. query parameters (who defines the name)
+- Jakarta Validation: `@Valid`, `@NotNull`, `@Size`, `@Min`, constraint annotations on data classes
+- How Spring intercepts requests and rejects invalid bodies before reaching the controller
+- `@RestController` and automatic JSON conversion
+- `HttpMessageConverter` and content negotiation (`Accept` header)
+- JavaBeans specification: origin of the name, purpose (data transfer objects)
+- Separation of domain objects from API input/output models (DTOs)
+- Brief history: Java, Kotlin island names, JavaBeans/coffee beans etymology
+
+---
+**Resources**
+
+- [Recording (part 1)](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261030_092916UTC-Meeting%20Recording.mp4)
+- [Recording (part 2)](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261030_102545UTC-Meeting%20Recording.mp4)
+- [Tic-Tac-Toe project](https://github.com/isel-leic-daw/s2627i-53d/tree/main/jvm/tic-tac-toe)
 
 ---
