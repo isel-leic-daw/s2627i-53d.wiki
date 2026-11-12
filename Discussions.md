@@ -1,3 +1,17 @@
+# Assignment Discussions
+
+## Assignment 2 - Group Discussions
+
+Date        | Time  | Group Nr  
+----------- | ----- | -----------  
+November 13 | 09:00 | 
+November 13 | 09:30 | 
+November 13 | 10:00 | 
+November 13 | 10:30 | 
+
+
+## Assignment 1 - Individual Discussions
+
 Date        | Time  | Student Nr  
 ----------- | ----- | -----------  
 October  30 | 16:00 | 51779 - Rafael
@@ -13,3 +27,5 @@ November 02 | 18:30 | 50495 - David
 November  02 | 19:00 | 50142 - Gabriel Subutzki
 November  02 | 19:30 | 47244 - Miguel Rios
 November  02 | 20:00 | 47264 - Pedro Correia
+
+
