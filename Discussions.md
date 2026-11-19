@@ -4,10 +4,25 @@
 
 Date        | Time  | Group Nr  
 ----------- | ----- | -----------  
-November 13 | 09:00 | 
-November 13 | 09:30 | 
-November 13 | 10:00 | 
-November 13 | 10:30 | 
+November 13 | 09:00 |
+November 13 | 09:30 |
+November 13 | 10:00 |
+November 13 | 10:30 |
+November 20 | 09:00 | Grupo 1
+November 20 | 09:30 | Grupo 6
+November 20 | 17:00 | Grupo 5
+November 20 | 17:30 | Grupo 11
+November 20 | 18:00 |
+November 20 | 18:30 |
+November 21 | 11:00 | Grupo 10
+November 21 | 11:30 | Grupo 13
+November 21 | 12:00 |
+November 23 | 14:30 | Grupo 14 e 15
+November 23 | 18:30 | Grupo 2
+November 23 | 19:00 | Grupo 4
+November 23 | 19:30 | Grupo 12
+November 23 | 20:00 | Grupo 7
+November 27 | 11h15 | Grupo 3
 
 
 ## Assignment 1 - Individual Discussions
