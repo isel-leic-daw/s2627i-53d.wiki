@@ -20,6 +20,7 @@
 - [Lesson 15 - Servlets, filters and the Spring MVC pipeline](#lesson-15---servlets-filters-and-the-spring-mvc-pipeline)
 - [Lesson 16 - Practical class: Spring MVC request data, validation and JSON](#lesson-16---practical-class-spring-mvc-request-data-validation-and-json)
 - [Lesson 17 - Spring MVC interceptors and argument resolvers](#lesson-17---spring-mvc-interceptors-and-argument-resolvers)
+- [Lesson 18 - Server-Sent Events (SSE)](#lesson-18---server-sent-events-sse)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -522,5 +523,44 @@ _04-11-2026 (G.2.10)_
 
 - [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261104_124352UTC-Meeting%20Recording.mp4)
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/1a79375)
+
+---
+
+# Lesson 18 - Server-Sent Events (SSE)
+
+_06-11-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Introduction to Server-Sent Events (SSE) as an HTTP extension for server-to-client communication
+- Motivation: limitations of standard HTTP request-response model for real-time applications
+- SSE specification: text/event-stream media type, event format, and long polling technique
+- Modern web architecture overview: intermediaries, load balancers, Docker, cloud hosting
+- Spring Boot implementation using SseEmitter
+- Low-level Servlet implementation for comparison
+- Browser-side EventSource API and React client demo
+
+**Topics Covered**
+
+- HTTP limitations: client-initiated communication only
+- Polling vs. long polling vs. SSE
+- SSE as a standardized long polling technique (specified in the WHATWG HTML Living Standard)
+- text/event-stream media type and its role
+- SSE event format: fields (event, data, id, retry), line format, blank-line delimiter
+- Last-Event-ID header for reconnection
+- Scalability trade-offs of persistent connections
+- Modern web architecture: reverse proxies, tunnels, load balancing, Docker replicas
+- Spring Boot SseEmitter API
+- Java ScheduledExecutorService for periodic event emission
+- CORS and @CrossOrigin annotation
+- Servlet-level SSE implementation
+- Browser EventSource API (HTML5 specification)
+- React client: state management, addEventListener for typed events, useEffect considerations
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261106_093049UTC-Meeting%20Recording.mp4)
+- [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/27b9be3)
 
 ---
