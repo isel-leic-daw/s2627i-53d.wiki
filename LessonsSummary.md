@@ -22,6 +22,7 @@
 - [Lesson 17 - Spring MVC interceptors and argument resolvers](#lesson-17---spring-mvc-interceptors-and-argument-resolvers)
 - [Lesson 18 - Server-Sent Events (SSE)](#lesson-18---server-sent-events-sse)
 - [Lesson 19 - Course project: a ChatGPT-like web application](#lesson-19---course-project-a-chatgpt-like-web-application)
+- [Lesson 20 - Web API design: resources, URIs and HTTP methods](#lesson-20---web-api-design-resources-uris-and-http-methods)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -592,5 +593,40 @@ _11-11-2026 (G.2.10)_
 **Resources**
 
 - [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261111_121946UTC-Meeting%20Recording.mp4)
+
+---
+
+# Lesson 20 - Web API design: resources, URIs and HTTP methods
+
+_27-11-2026 (F.-1.11 LH3)_
+
+**Summary**
+
+- Introduced the foundational steps for designing a modern web application, focusing on API-first thinking.
+- Reviewed the three pillars of the Web Architecture (W3C, 2004): identification, interaction, and formats.
+- Explained what resources are and how URIs identify them.
+- Covered the semantics of HTTP methods: GET, POST, PUT, PATCH, DELETE.
+- Discussed REST API design principles: resource-oriented URIs, nouns over verbs, uniform interfaces.
+- Demonstrated analysis of real API examples (TikTok app, mail API, OpenAPI/Swagger format).
+- Introduced idempotency and safety as properties of HTTP methods.
+- Previewed next week's topics: infrastructure, reverse proxies, load balancers.
+
+**Topics Covered**
+
+- Web application architecture: client, server, and the API as the "glue"
+- The W3C Web Architecture document (2004) and its three pillars
+- Resources, URIs, and resource identification
+- HTTP methods and their semantics: GET, POST, PUT, PATCH, DELETE
+- Safety and idempotency of HTTP methods
+- REST API design principles
+- OpenAPI/Swagger file structure
+- Resource naming conventions: nouns vs. verbs in URIs
+- Practical API analysis: TikTok app, mail API, Gemini chat
+- Using AI tools to validate API design decisions
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261127_100949UTC-Meeting%20Recording.mp4)
 
 ---
