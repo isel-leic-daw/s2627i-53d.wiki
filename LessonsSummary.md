@@ -21,6 +21,7 @@
 - [Lesson 16 - Practical class: Spring MVC request data, validation and JSON](#lesson-16---practical-class-spring-mvc-request-data-validation-and-json)
 - [Lesson 17 - Spring MVC interceptors and argument resolvers](#lesson-17---spring-mvc-interceptors-and-argument-resolvers)
 - [Lesson 18 - Server-Sent Events (SSE)](#lesson-18---server-sent-events-sse)
+- [Lesson 19 - Course project: a ChatGPT-like web application](#lesson-19---course-project-a-chatgpt-like-web-application)
 
 # Lesson 01 - DAW intro and distinguish from IPW and LS
 
@@ -562,5 +563,34 @@ _06-11-2026 (F.-1.11 LH3)_
 
 - [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261106_093049UTC-Meeting%20Recording.mp4)
 - [Code repository](https://github.com/isel-leic-daw/s2627i-53d/commit/27b9be3)
+
+---
+
+# Lesson 19 - Course project: a ChatGPT-like web application
+
+_11-11-2026 (G.2.10)_
+
+**Summary**
+
+- Short lesson focused on introducing the course project: building a ChatGPT-like web application using LLM APIs.
+- The project requirements, the recommended architecture and key technical concepts were explained: system prompts, token usage, streaming responses and Server-Sent Events.
+- Deadlines and discussion scheduling were communicated: requirements document in the repository by 15 November, requirements discussions in the week of 16-20 November, final delivery on 3 December.
+
+**Topics Covered**
+
+- Project brief: building a ChatGPT/Claude-style web application
+- Choice of LLM API (OpenAI, Anthropic, Gemini, Perplexity, or local models such as Ollama)
+- How LLMs work: stateless interactions, context window, token consumption
+- System prompts vs. user prompts
+- Conversation history and context compaction
+- Streaming responses from the LLM APIs, forwarded to the browser via Server-Sent Events (SSE)
+- Recommended architecture: React frontend, Kotlin/JVM backend, PostgreSQL
+- Deployment: Docker containers, reverse proxy, load balancer
+- Project deadlines and discussion scheduling
+
+---
+**Resources**
+
+- [Recording](https://iselpt-my.sharepoint.com/personal/lfalcao_cc_isel_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2Flfalcao_cc_isel_pt%2FDocuments%2FISEL%2FDisciplinas%2FVideos%2F2026-2027i%20-%20DAW-LEIC53D%2FDAW%20-%20LEIC53D-20261111_121946UTC-Meeting%20Recording.mp4)
 
 ---
